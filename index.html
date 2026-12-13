@@ -363,7 +363,7 @@
   </main>
 </div>
 
-<script src="config.js?v=2"></script>
+<script src="config.js?v=4"></script>
 <script>
 (function () {
   const C = window.CONFIG || {};
@@ -450,8 +450,8 @@
     } catch (e) { return null; }
   }
   const code = new URLSearchParams(location.search).get('i');
-  if (code) { inv = readInv(code); if (inv) { try { localStorage.setItem('xv-inv', JSON.stringify(inv)); } catch (e) {} } }
-  if (!inv && !code) { try { inv = JSON.parse(localStorage.getItem('xv-inv')); } catch (e) {} }
+  if (code) { inv = readInv(code); if (inv) { try { localStorage.setItem('xv-neizi-inv', JSON.stringify(inv)); } catch (e) {} } }
+  if (!inv && !code) { try { inv = JSON.parse(localStorage.getItem('xv-neizi-inv')); } catch (e) {} }
   const seatsTxt = n => n === 1 ? '1 persona' : n + ' personas';
   if (inv) {
     if (inv.nombre) { $('#rName').value = inv.nombre; $('#msgName').value = inv.nombre; }

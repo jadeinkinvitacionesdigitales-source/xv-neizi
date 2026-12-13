@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#050206">
+<meta name="theme-color" content="#1a0709">
 <title>Panel XV Neizi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -219,12 +219,12 @@ h2{font-family:var(--display);font-weight:400;font-size:20px;letter-spacing:.05e
   </div>
 </div>
 
-<script src="config.js?v=3"></script>
+<script src="config.js?v=4"></script>
 <script>
 (() => {
   const API = (window.CONFIG && CONFIG.apiUrl) || '';
   const WEB = (window.CONFIG && CONFIG.web) || location.href.replace(/panel\.html.*$/, '');
-  const KEY = 'xv-panel-clave', LOCAL = 'xv-invitaciones';
+  const KEY = 'xv-neizi-panel-clave', LOCAL = 'xv-neizi-invitaciones';
   const $ = id => document.getElementById(id);
   const norm = s => String(s || '').trim().toLowerCase();
   const store = {
@@ -291,7 +291,8 @@ h2{font-family:var(--display);font-weight:400;font-size:20px;letter-spacing:.05e
   function render() {
     const conf = lastPerName(data.confirmaciones);
     const yes = conf.filter(r => r.asistira === 'Sí'), no = conf.filter(r => r.asistira === 'No');
-    const answered = new Set(conf.map(r => norm(r.nombre)));
+    // Cuenta como respondida por el nombre escrito o por el enlace que usó
+    const answered = new Set(conf.flatMap(r => [norm(r.nombre), norm(r.invitacion)]));
     const invs = data.invitaciones.map(i => ({ nombre: String(i.nombre), puestos: +i.puestos || 0 }));
     const pending = invs.filter(i => !answered.has(norm(i.nombre)));
 
@@ -349,7 +350,8 @@ h2{font-family:var(--display);font-weight:400;font-size:20px;letter-spacing:.05e
     // Invitaciones
     const ir = $('invRows'); ir.innerHTML = '';
     if (!invs.length) { const td = el('td', 'empty', 'Todavía no has creado invitaciones.'); td.colSpan = 4; const tr = el('tr'); tr.append(td); ir.append(tr); }
-    const confByName = new Map(conf.map(r => [norm(r.nombre), r]));
+    const confByName = new Map();
+    conf.forEach(r => [norm(r.invitacion), norm(r.nombre)].forEach(k => { if (k && !confByName.has(k)) confByName.set(k, r); }));
     invs.forEach(i => {
       const tr = el('tr'); const c = confByName.get(norm(i.nombre)); const st = el('td');
       if (!c) st.append(el('span', 'pill no', 'Pendiente'));
