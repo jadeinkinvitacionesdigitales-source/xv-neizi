@@ -58,6 +58,9 @@
     font-family:var(--font-display);font-size:.8rem;letter-spacing:.3em;color:var(--burgundy)}
   .vacio img{width:38%;opacity:.55}
   .foto.lista .vacio{display:none}
+  /* Fotos sueltas, repartidas entre las secciones */
+  .foto-suelta{width:100%;max-width:440px;margin:0 auto;aspect-ratio:2/3;overflow:hidden;border-radius:1rem;box-shadow:var(--shadow-warm),var(--glow-gold)}
+  .foto-suelta.horizontal{aspect-ratio:3/2;max-width:720px}
 
   /* ----- Colores reservados ----- */
   .colores{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.9rem 1.6rem;font-family:var(--font-display);font-size:.875rem;letter-spacing:.3em;color:var(--burgundy)}
@@ -169,6 +172,11 @@
       </div>
     </section>
 
+    <!-- Foto 1 -->
+    <section class="py-10">
+      <div class="reveal"><div class="foto foto-suelta horizontal" data-foto="img/galeria-1.jpg"></div></div>
+    </section>
+
     <div class="reveal py-2"><img src="img/diseno/separador.webp" alt="" loading="lazy" aria-hidden="true" class="mx-auto w-[min(76vw,420px)] opacity-90"></div>
 
     <!-- Cuenta regresiva -->
@@ -227,22 +235,6 @@
 
     <div class="reveal py-2"><img src="img/diseno/separador.webp" alt="" loading="lazy" aria-hidden="true" class="mx-auto w-[min(76vw,420px)] opacity-90"></div>
 
-    <!-- Galería: coloca img/galeria-1.jpg … img/galeria-4.jpg (para más, copia un marco) -->
-    <section class="py-14">
-      <div class="reveal">
-        <div class="text-center"><h2 class="font-display inline-block rounded-2xl bg-[var(--burgundy)]/40 px-6 py-2 text-center text-[clamp(1.4rem,4.4vw,2.2rem)] tracking-[0.18em] uppercase text-[var(--champagne)]" style="text-shadow:0 2px 10px rgba(0,0,0,0.35)">Momentos</h2></div>
-        <p class="mt-3 text-center font-body text-sm tracking-[0.2em] text-[var(--burgundy-deep)] font-semibold">Desliza para ver <span class="slide-hint">↔</span></p>
-        <div class="no-scrollbar mt-8 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-4">
-          <div class="foto aspect-[3/4] w-[84vw] max-w-[430px] flex-shrink-0 snap-center overflow-hidden rounded-xl md:w-[400px]" style="box-shadow:var(--shadow-warm)" data-foto="img/galeria-1.jpg" data-pos="22% 50%"><div class="vacio"><img src="img/diseno/mascara.webp" alt="">FOTO 1</div></div>
-          <div class="foto aspect-[3/4] w-[84vw] max-w-[430px] flex-shrink-0 snap-center overflow-hidden rounded-xl md:w-[400px]" style="box-shadow:var(--shadow-warm)" data-foto="img/galeria-2.jpg"><div class="vacio"><img src="img/diseno/mascara.webp" alt="">FOTO 2</div></div>
-          <div class="foto aspect-[3/4] w-[84vw] max-w-[430px] flex-shrink-0 snap-center overflow-hidden rounded-xl md:w-[400px]" style="box-shadow:var(--shadow-warm)" data-foto="img/galeria-3.jpg"><div class="vacio"><img src="img/diseno/mascara.webp" alt="">FOTO 3</div></div>
-          <div class="foto aspect-[3/4] w-[84vw] max-w-[430px] flex-shrink-0 snap-center overflow-hidden rounded-xl md:w-[400px]" style="box-shadow:var(--shadow-warm)" data-foto="img/galeria-4.jpg"><div class="vacio"><img src="img/diseno/mascara.webp" alt="">FOTO 4</div></div>
-        </div>
-      </div>
-    </section>
-
-    <div class="reveal py-2"><img src="img/diseno/separador.webp" alt="" loading="lazy" aria-hidden="true" class="mx-auto w-[min(76vw,420px)] opacity-90"></div>
-
     <!-- Dress code -->
     <section class="py-14">
       <div class="reveal">
@@ -263,6 +255,11 @@
           <span><i style="background:var(--burgundy)"></i>BORGOÑA</span>
         </div>
       </div>
+    </section>
+
+    <!-- Foto 2 -->
+    <section class="py-10">
+      <div class="reveal"><div class="foto foto-suelta" data-foto="img/galeria-2.jpg"></div></div>
     </section>
 
     <div class="reveal py-2"><img src="img/diseno/separador.webp" alt="" loading="lazy" aria-hidden="true" class="mx-auto w-[min(76vw,420px)] opacity-90"></div>
@@ -296,6 +293,11 @@
       </div>
     </section>
 
+    <!-- Foto 3 -->
+    <section class="py-10">
+      <div class="reveal"><div class="foto foto-suelta" data-foto="img/galeria-3.jpg"></div></div>
+    </section>
+
     <div class="reveal py-2"><img src="img/diseno/separador.webp" alt="" loading="lazy" aria-hidden="true" class="mx-auto w-[min(76vw,420px)] opacity-90"></div>
 
     <!-- Mensaje para la quinceañera -->
@@ -323,6 +325,11 @@
         <p class="font-script mt-8 text-[clamp(2rem,8vw,3.2rem)]"><span class="inline-block rounded-2xl bg-[var(--burgundy)]/40 px-6 py-1"><span class="gold-text" style="text-shadow:none">Neizi Lisbeth Samaniego Aguilar</span></span></p>
         <p class="font-display mt-2 text-sm tracking-[0.4em] text-[var(--burgundy-deep)] font-semibold">23 · 01 · 2027</p>
       </div>
+    </section>
+
+    <!-- Foto 4 -->
+    <section class="py-10">
+      <div class="reveal"><div class="foto foto-suelta" data-foto="img/galeria-4.jpg"></div></div>
     </section>
 
 
