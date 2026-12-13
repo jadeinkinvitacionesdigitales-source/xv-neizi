@@ -1,7 +1,7 @@
 // Dirección de la "Aplicación web" de Google Apps Script (termina en /exec).
 // Mientras esté vacía: la invitación envía todo por WhatsApp y el panel no muestra respuestas.
 window.CONFIG = {
-  apiUrl: '',
+  apiUrl: 'https://script.google.com/macros/s/AKfycbwejgqRVpWJPGohRysx3NSkQxpNgJLwk5K77-lkA_ncWHCEPj-ITs2WGxxSH5PXfPea/exec',
 
   // Dirección pública de la invitación (para los enlaces personalizados del panel)
   web: 'https://jadeinkinvitacionesdigitales-source.github.io/xv-neizi/',
