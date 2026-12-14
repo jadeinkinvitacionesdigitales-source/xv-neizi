@@ -13,7 +13,7 @@ window.CONFIG = {
   fechaEvento: '2027-01-23T20:00:00-05:00',
 
   // Fecha límite para confirmar (déjala vacía para no mostrarla)
-  confirmarAntesDe: '23 de diciembre de 2026',
+  confirmarAntesDe: '31 de diciembre de 2026',
 
   // Música: pon tu archivo en la carpeta musica/ con este nombre
   musica: 'musica/cancion.mp3'
